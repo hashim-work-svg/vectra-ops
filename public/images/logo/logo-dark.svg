@@ -1,0 +1,12 @@
+<svg width="154" height="32" viewBox="0 0 154 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vo-gd" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#vo-gd)"/>
+  <path d="M8.5 10L16 23.5L23.5 10H19.6L16 17L12.4 10H8.5Z" fill="white"/>
+  <circle cx="16" cy="9.2" r="1.8" fill="#E0F2FE"/>
+  <text x="41" y="21.5" font-family="Inter, Outfit, system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">Vectra <tspan fill="#38BDF8">Ops</tspan></text>
+</svg>
